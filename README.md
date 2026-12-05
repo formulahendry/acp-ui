@@ -254,7 +254,7 @@ When you open ACP UI in a browser at [acp-ui.github.io](https://acp-ui.github.io
 
   ```sh
   git clone https://github.com/formulahendry/acp-ui.git
-  cd acp-ui && npm install && npm run preview:web
+  cd acp-ui && npm install && npm run build -- --outDir dist-web && npm run preview:web
   ```
 
   then open `http://localhost:4173/` and add a `ws://<LAN IP>:3000/` agent as usual.
